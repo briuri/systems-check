@@ -142,7 +142,7 @@ open class Grid<T>(val width: Int, val height: Int, private val defaultValue: T)
         for (y in yRange) {
             for (x in xRange) {
                 val value = get(x, y)
-                output.append(get(x, y))
+                output.append(value)
                 if (value is Int) {
                     output.append("\t")
                 }
